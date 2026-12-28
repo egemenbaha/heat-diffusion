@@ -1,0 +1,87 @@
+{
+  "project": "Heat Diffusion",
+  "notebook": "03_HeatDiffusion.ipynb",
+  "notebook_sha256": "8bb390e2ad0ddebf573dbcd1f2fa13a3951eaa6b77f9152919c4db025c978cff",
+  "isolated_local_run": {
+    "environment": {
+      "python": "3.14.6",
+      "machine": "arm64",
+      "runtime": "local",
+      "started_utc": "2026-12-28T17:06:56.770149+00:00",
+      "versions": {
+        "numpy": "2.4.6",
+        "scipy": "1.18.0",
+        "matplotlib": "3.11.0"
+      }
+    },
+    "projects": {
+      "HeatDiffusion": {
+        "checks": "PASS",
+        "elapsed_s": 0.70625,
+        "source_sha256_at_build": "75fc5d199c8848efb50a9f817518b22253349d0d68715bf34ffea110ef921eb2",
+        "metrics": {
+          "order": 2.0000699593736466,
+          "error_160_K": 0.0013357539164005061,
+          "mode39_unstable_K": 499.73436995750995,
+          "trials": 100,
+          "seed_range": [
+            100,
+            199
+          ],
+          "median_transfer_K": 0.25424282470270176,
+          "p95_transfer_K": 0.2995830600675746,
+          "median_diffusivity_m2_s": 9.999999999999999e-05,
+          "batch_s": 0.002863583998987451
+        }
+      }
+    }
+  },
+  "previous_colab_run": {
+    "environment": {
+      "python": "3.13.18",
+      "machine": "x86_64",
+      "runtime": "Colab",
+      "started_utc": "2026-12-28T17:00:15.371659+00:00",
+      "versions": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.3",
+        "matplotlib": "3.10.0"
+      }
+    },
+    "projects": {
+      "HeatDiffusion": {
+        "checks": "PASS",
+        "elapsed_s": 1.33021,
+        "source_sha256_at_build": "75fc5d199c8848efb50a9f817518b22253349d0d68715bf34ffea110ef921eb2",
+        "metrics": {
+          "order": 2.0000699593736466,
+          "error_160_K": 0.0013357539164005061,
+          "mode39_unstable_K": 499.73436995750995,
+          "trials": 100,
+          "seed_range": [
+            100,
+            199
+          ],
+          "median_transfer_K": 0.25424282470270176,
+          "p95_transfer_K": 0.2995830600675746,
+          "median_diffusivity_m2_s": 9.999999999999999e-05,
+          "batch_s": 0.011568603999990046
+        }
+      }
+    }
+  },
+  "provenance": "The Colab record is the project section of the 28 December 2026 combined CPU run. The local record is from a fresh isolated process.",
+  "same_build_id": true,
+  "cross_runtime_checks": [
+    {
+      "field": "order",
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-08
+    },
+    {
+      "field": "median_transfer_K",
+      "max_absolute_difference": 0.0,
+      "absolute_tolerance": 1e-09
+    }
+  ]
+}
